@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Smart Emotional Simulator</title>
+
+<meta name="description" content="Mood AI Simulator">
+<meta name="keywords" content="Mood AI Stress Calm">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<h1>🧠 Emotional State Dashboard</h1>
+
+
+<div class="dashboard">
+
+
+<div class="card">
+
+<h3>Mood Score</h3>
+
+<div id="score" class="big">50</div>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Current State</h3>
+
+<div id="state" class="big">Neutral</div>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>AI Prediction</h3>
+
+<div id="ai" class="big">Stable</div>
+
+</div>
+
+
+</div>
+
+
+
+<div class="circleBox">
+
+<div id="circle"></div>
+
+</div>
+
+
+
+<div class="buttons">
+
+<button onclick="resetSim()">Reset</button>
+
+<button onclick="exportJSON()">Export JSON</button>
+
+<button onclick="toggleTheme()">Theme</button>
+
+</div>
+
+
+
+<h2>Recent Events</h2>
+
+<ul id="log"></ul>
+
+
+<h2>Mood Graph</h2>
+
+<canvas id="graph"></canvas>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
